@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Refresh Confirmation",
+  "version": "1.0",
+  "description": "Shows a confirmation dialog before refreshing the page with F5 or Ctrl+R.",
+  "permissions": ["scripting"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
